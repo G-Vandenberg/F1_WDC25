@@ -1,184 +1,461 @@
 round,grand_prix,driver,team,grid_position,made_q3
-1,Australian Grand Prix,Lando Norris,McLaren,3,1
-1,Australian Grand Prix,Oscar Piastri,McLaren,4,1
-1,Australian Grand Prix,Max Verstappen,Red Bull,1,1
-1,Australian Grand Prix,George Russell,Mercedes,5,1
-1,Australian Grand Prix,Kimi Antonelli,Mercedes,9,0
-1,Australian Grand Prix,Charles Leclerc,Ferrari,2,1
-1,Australian Grand Prix,Carlos Sainz,Williams,13,0
-
-2,Saudi Arabian Grand Prix,Lando Norris,McLaren,5,1
-2,Saudi Arabian Grand Prix,Oscar Piastri,McLaren,3,1
-2,Saudi Arabian Grand Prix,Max Verstappen,Red Bull,1,1
-2,Saudi Arabian Grand Prix,George Russell,Mercedes,7,1
-2,Saudi Arabian Grand Prix,Kimi Antonelli,Mercedes,11,0
-2,Saudi Arabian Grand Prix,Charles Leclerc,Ferrari,2,1
-2,Saudi Arabian Grand Prix,Carlos Sainz,Williams,16,0
-
-3,Bahrain Grand Prix,Lando Norris,McLaren,3,1
-3,Bahrain Grand Prix,Oscar Piastri,McLaren,5,1
-3,Bahrain Grand Prix,Max Verstappen,Red Bull,1,1
-3,Bahrain Grand Prix,George Russell,Mercedes,4,1
-3,Bahrain Grand Prix,Kimi Antonelli,Mercedes,9,0
-3,Bahrain Grand Prix,Charles Leclerc,Ferrari,2,1
-3,Bahrain Grand Prix,Carlos Sainz,Williams,14,0
-
-4,Japanese Grand Prix,Lando Norris,McLaren,4,1
-4,Japanese Grand Prix,Oscar Piastri,McLaren,5,1
-4,Japanese Grand Prix,Max Verstappen,Red Bull,1,1
-4,Japanese Grand Prix,George Russell,Mercedes,7,1
-4,Japanese Grand Prix,Kimi Antonelli,Mercedes,10,0
-4,Japanese Grand Prix,Charles Leclerc,Ferrari,3,1
-4,Japanese Grand Prix,Carlos Sainz,Williams,15,0
-
-5,Chinese Grand Prix,Lando Norris,McLaren,2,1
-5,Chinese Grand Prix,Oscar Piastri,McLaren,3,1
-5,Chinese Grand Prix,Max Verstappen,Red Bull,1,1
-5,Chinese Grand Prix,George Russell,Mercedes,4,1
-5,Chinese Grand Prix,Kimi Antonelli,Mercedes,11,0
-5,Chinese Grand Prix,Charles Leclerc,Ferrari,5,1
-5,Chinese Grand Prix,Carlos Sainz,Williams,13,0
-
-6,Miami Grand Prix,Lando Norris,McLaren,3,1
-6,Miami Grand Prix,Oscar Piastri,McLaren,2,1
-6,Miami Grand Prix,Max Verstappen,Red Bull,1,1
-6,Miami Grand Prix,George Russell,Mercedes,5,1
-6,Miami Grand Prix,Kimi Antonelli,Mercedes,7,1
-6,Miami Grand Prix,Charles Leclerc,Ferrari,4,1
-6,Miami Grand Prix,Carlos Sainz,Williams,16,0
-
-7,Emilia Romagna Grand Prix,Lando Norris,McLaren,2,1
-7,Emilia Romagna Grand Prix,Oscar Piastri,McLaren,6,1
-7,Emilia Romagna Grand Prix,Max Verstappen,Red Bull,1,1
-7,Emilia Romagna Grand Prix,George Russell,Mercedes,4,1
-7,Emilia Romagna Grand Prix,Kimi Antonelli,Mercedes,9,0
-7,Emilia Romagna Grand Prix,Charles Leclerc,Ferrari,3,1
-7,Emilia Romagna Grand Prix,Carlos Sainz,Williams,15,0
-
-8,Monaco Grand Prix,Lando Norris,McLaren,3,1
-8,Monaco Grand Prix,Oscar Piastri,McLaren,8,1
-8,Monaco Grand Prix,Max Verstappen,Red Bull,1,1
-8,Monaco Grand Prix,George Russell,Mercedes,4,1
-8,Monaco Grand Prix,Kimi Antonelli,Mercedes,12,0
-8,Monaco Grand Prix,Charles Leclerc,Ferrari,2,1
-8,Monaco Grand Prix,Carlos Sainz,Williams,14,0
-
-9,Canadian Grand Prix,Lando Norris,McLaren,1,1
-9,Canadian Grand Prix,Oscar Piastri,McLaren,6,1
-9,Canadian Grand Prix,Max Verstappen,Red Bull,2,1
-9,Canadian Grand Prix,George Russell,Mercedes,5,1
-9,Canadian Grand Prix,Kimi Antonelli,Mercedes,9,0
-9,Canadian Grand Prix,Charles Leclerc,Ferrari,3,1
-9,Canadian Grand Prix,Carlos Sainz,Williams,18,0
-
-10,Spanish Grand Prix,Lando Norris,McLaren,3,1
-10,Spanish Grand Prix,Oscar Piastri,McLaren,6,1
-10,Spanish Grand Prix,Max Verstappen,Red Bull,1,1
-10,Spanish Grand Prix,George Russell,Mercedes,4,1
-10,Spanish Grand Prix,Kimi Antonelli,Mercedes,9,0
-10,Spanish Grand Prix,Charles Leclerc,Ferrari,2,1
-10,Spanish Grand Prix,Carlos Sainz,Williams,13,0
-
-11,Austrian Grand Prix,Lando Norris,McLaren,2,1
-11,Austrian Grand Prix,Oscar Piastri,McLaren,3,1
-11,Austrian Grand Prix,Max Verstappen,Red Bull,1,1
-11,Austrian Grand Prix,George Russell,Mercedes,4,1
-11,Austrian Grand Prix,Kimi Antonelli,Mercedes,6,1
-11,Austrian Grand Prix,Charles Leclerc,Ferrari,5,1
-11,Austrian Grand Prix,Carlos Sainz,Williams,17,0
-
-12,British Grand Prix,Lando Norris,McLaren,1,1
-12,British Grand Prix,Oscar Piastri,McLaren,5,1
-12,British Grand Prix,Max Verstappen,Red Bull,2,1
-12,British Grand Prix,George Russell,Mercedes,4,1
-12,British Grand Prix,Kimi Antonelli,Mercedes,9,0
-12,British Grand Prix,Charles Leclerc,Ferrari,3,1
-12,British Grand Prix,Carlos Sainz,Williams,14,0
-
-13,Belgian Grand Prix,Lando Norris,McLaren,3,1
-13,Belgian Grand Prix,Oscar Piastri,McLaren,6,1
-13,Belgian Grand Prix,Max Verstappen,Red Bull,1,1
-13,Belgian Grand Prix,George Russell,Mercedes,4,1
-13,Belgian Grand Prix,Kimi Antonelli,Mercedes,5,1
-13,Belgian Grand Prix,Charles Leclerc,Ferrari,2,1
-13,Belgian Grand Prix,Carlos Sainz,Williams,12,0
-
-14,Hungarian Grand Prix,Lando Norris,McLaren,2,1
-14,Hungarian Grand Prix,Oscar Piastri,McLaren,5,1
-14,Hungarian Grand Prix,Max Verstappen,Red Bull,1,1
-14,Hungarian Grand Prix,George Russell,Mercedes,4,1
-14,Hungarian Grand Prix,Kimi Antonelli,Mercedes,10,0
-14,Hungarian Grand Prix,Charles Leclerc,Ferrari,3,1
-14,Hungarian Grand Prix,Carlos Sainz,Williams,14,0
-
-15,Dutch Grand Prix,Lando Norris,McLaren,3,1
-15,Dutch Grand Prix,Oscar Piastri,McLaren,8,1
-15,Dutch Grand Prix,Max Verstappen,Red Bull,1,1
-15,Dutch Grand Prix,George Russell,Mercedes,5,1
-15,Dutch Grand Prix,Kimi Antonelli,Mercedes,7,1
-15,Dutch Grand Prix,Charles Leclerc,Ferrari,2,1
-15,Dutch Grand Prix,Carlos Sainz,Williams,12,0
-
-16,Italian Grand Prix,Lando Norris,McLaren,5,1
-16,Italian Grand Prix,Oscar Piastri,McLaren,6,1
-16,Italian Grand Prix,Max Verstappen,Red Bull,1,1
-16,Italian Grand Prix,George Russell,Mercedes,3,1
-16,Italian Grand Prix,Kimi Antonelli,Mercedes,7,1
-16,Italian Grand Prix,Charles Leclerc,Ferrari,2,1
-16,Italian Grand Prix,Carlos Sainz,Williams,17,0
-
-17,Azerbaijan Grand Prix,Lando Norris,McLaren,2,1
-17,Azerbaijan Grand Prix,Oscar Piastri,McLaren,4,1
-17,Azerbaijan Grand Prix,Max Verstappen,Red Bull,1,1
-17,Azerbaijan Grand Prix,George Russell,Mercedes,5,1
-17,Azerbaijan Grand Prix,Kimi Antonelli,Mercedes,8,1
-17,Azerbaijan Grand Prix,Charles Leclerc,Ferrari,3,1
-17,Azerbaijan Grand Prix,Carlos Sainz,Williams,14,0
-
-18,Singapore Grand Prix,Lando Norris,McLaren,4,1
-18,Singapore Grand Prix,Oscar Piastri,McLaren,8,1
-18,Singapore Grand Prix,Max Verstappen,Red Bull,1,1
-18,Singapore Grand Prix,George Russell,Mercedes,5,1
-18,Singapore Grand Prix,Kimi Antonelli,Mercedes,7,1
-18,Singapore Grand Prix,Charles Leclerc,Ferrari,2,1
-18,Singapore Grand Prix,Carlos Sainz,Williams,16,0
-
-19,United States Grand Prix,Lando Norris,McLaren,2,1
-19,United States Grand Prix,Oscar Piastri,McLaren,5,1
-19,United States Grand Prix,Max Verstappen,Red Bull,1,1
-19,United States Grand Prix,George Russell,Mercedes,4,1
-19,United States Grand Prix,Kimi Antonelli,Mercedes,14,0
-19,United States Grand Prix,Charles Leclerc,Ferrari,3,1
-19,United States Grand Prix,Carlos Sainz,Williams,20,0
-
-20,Mexico City Grand Prix,Lando Norris,McLaren,1,1
-20,Mexico City Grand Prix,Oscar Piastri,McLaren,6,1
-20,Mexico City Grand Prix,Max Verstappen,Red Bull,3,1
-20,Mexico City Grand Prix,George Russell,Mercedes,7,1
-20,Mexico City Grand Prix,Kimi Antonelli,Mercedes,5,1
-20,Mexico City Grand Prix,Charles Leclerc,Ferrari,2,1
-20,Mexico City Grand Prix,Carlos Sainz,Williams,17,0
-
-21,São Paulo Grand Prix,Lando Norris,McLaren,1,1
-21,São Paulo Grand Prix,Oscar Piastri,McLaren,6,1
-21,São Paulo Grand Prix,Max Verstappen,Red Bull,3,1
-21,São Paulo Grand Prix,George Russell,Mercedes,4,1
-21,São Paulo Grand Prix,Kimi Antonelli,Mercedes,2,1
-21,São Paulo Grand Prix,Charles Leclerc,Ferrari,15,0
-21,São Paulo Grand Prix,Carlos Sainz,Williams,13,0
-
-22,Las Vegas Grand Prix,Lando Norris,McLaren,2,1
-22,Las Vegas Grand Prix,Oscar Piastri,McLaren,7,1
-22,Las Vegas Grand Prix,Max Verstappen,Red Bull,1,1
-22,Las Vegas Grand Prix,George Russell,Mercedes,3,1
-22,Las Vegas Grand Prix,Kimi Antonelli,Mercedes,6,1
-22,Las Vegas Grand Prix,Charles Leclerc,Ferrari,4,1
-22,Las Vegas Grand Prix,Carlos Sainz,Williams,9,0
-
-23,Qatar Grand Prix,Lando Norris,McLaren,4,1
-23,Qatar Grand Prix,Oscar Piastri,McLaren,2,1
-23,Qatar Grand Prix,Max Verstappen,Red Bull,1,1
-23,Qatar Grand Prix,George Russell,Mercedes,6,1
-23,Qatar Grand Prix,Kimi Antonelli,Mercedes,5,1
-23,Qatar Grand Prix,Charles Leclerc,Ferrari,8,1
-23,Qatar Grand Prix,Carlos Sainz,Williams,3,1
+1,Australian Grand Prix,Lando Norris,McLaren,1.0,1
+1,Australian Grand Prix,Oscar Piastri,McLaren,2.0,1
+1,Australian Grand Prix,Max Verstappen,Red Bull Racing,3.0,1
+1,Australian Grand Prix,George Russell,Mercedes,4.0,1
+1,Australian Grand Prix,Yuki Tsunoda,Racing Bulls,5.0,1
+1,Australian Grand Prix,Alexander Albon,Williams,6.0,1
+1,Australian Grand Prix,Charles Leclerc,Ferrari,7.0,1
+1,Australian Grand Prix,Lewis Hamilton,Ferrari,8.0,1
+1,Australian Grand Prix,Pierre Gasly,Alpine,9.0,1
+1,Australian Grand Prix,Carlos Sainz,Williams,10.0,1
+1,Australian Grand Prix,Isack Hadjar,Racing Bulls,11.0,0
+1,Australian Grand Prix,Fernando Alonso,Aston Martin,12.0,0
+1,Australian Grand Prix,Lance Stroll,Aston Martin,13.0,0
+1,Australian Grand Prix,Jack Doohan,Alpine,14.0,0
+1,Australian Grand Prix,Gabriel Bortoleto,Kick Sauber,15.0,0
+1,Australian Grand Prix,Andrea Kimi Antonelli,Mercedes,16.0,0
+1,Australian Grand Prix,Nico Hulkenberg,Kick Sauber,17.0,0
+1,Australian Grand Prix,Liam Lawson,Red Bull Racing,18.0,0
+1,Australian Grand Prix,Esteban Ocon,Haas F1 Team,19.0,0
+1,Australian Grand Prix,Oliver Bearman,Haas F1 Team,20.0,0
+2,Chinese Grand Prix,Oscar Piastri,McLaren,1.0,1
+2,Chinese Grand Prix,George Russell,Mercedes,2.0,1
+2,Chinese Grand Prix,Lando Norris,McLaren,3.0,1
+2,Chinese Grand Prix,Max Verstappen,Red Bull Racing,4.0,1
+2,Chinese Grand Prix,Lewis Hamilton,Ferrari,5.0,1
+2,Chinese Grand Prix,Charles Leclerc,Ferrari,6.0,1
+2,Chinese Grand Prix,Isack Hadjar,Racing Bulls,7.0,1
+2,Chinese Grand Prix,Andrea Kimi Antonelli,Mercedes,8.0,1
+2,Chinese Grand Prix,Yuki Tsunoda,Racing Bulls,9.0,1
+2,Chinese Grand Prix,Alexander Albon,Williams,10.0,1
+2,Chinese Grand Prix,Esteban Ocon,Haas F1 Team,11.0,0
+2,Chinese Grand Prix,Nico Hulkenberg,Kick Sauber,12.0,0
+2,Chinese Grand Prix,Fernando Alonso,Aston Martin,13.0,0
+2,Chinese Grand Prix,Lance Stroll,Aston Martin,14.0,0
+2,Chinese Grand Prix,Carlos Sainz,Williams,15.0,0
+2,Chinese Grand Prix,Pierre Gasly,Alpine,16.0,0
+2,Chinese Grand Prix,Oliver Bearman,Haas F1 Team,17.0,0
+2,Chinese Grand Prix,Jack Doohan,Alpine,18.0,0
+2,Chinese Grand Prix,Gabriel Bortoleto,Kick Sauber,19.0,0
+2,Chinese Grand Prix,Liam Lawson,Red Bull Racing,20.0,0
+3,Japanese Grand Prix,Max Verstappen,Red Bull Racing,1.0,1
+3,Japanese Grand Prix,Lando Norris,McLaren,2.0,1
+3,Japanese Grand Prix,Oscar Piastri,McLaren,3.0,1
+3,Japanese Grand Prix,Charles Leclerc,Ferrari,4.0,1
+3,Japanese Grand Prix,George Russell,Mercedes,5.0,1
+3,Japanese Grand Prix,Kimi Antonelli,Mercedes,6.0,1
+3,Japanese Grand Prix,Isack Hadjar,Racing Bulls,7.0,1
+3,Japanese Grand Prix,Lewis Hamilton,Ferrari,8.0,1
+3,Japanese Grand Prix,Alexander Albon,Williams,9.0,1
+3,Japanese Grand Prix,Oliver Bearman,Haas F1 Team,10.0,1
+3,Japanese Grand Prix,Pierre Gasly,Alpine,11.0,0
+3,Japanese Grand Prix,Carlos Sainz,Williams,12.0,0
+3,Japanese Grand Prix,Fernando Alonso,Aston Martin,13.0,0
+3,Japanese Grand Prix,Liam Lawson,Racing Bulls,14.0,0
+3,Japanese Grand Prix,Yuki Tsunoda,Red Bull Racing,15.0,0
+3,Japanese Grand Prix,Nico Hulkenberg,Kick Sauber,16.0,0
+3,Japanese Grand Prix,Gabriel Bortoleto,Kick Sauber,17.0,0
+3,Japanese Grand Prix,Esteban Ocon,Haas F1 Team,18.0,0
+3,Japanese Grand Prix,Jack Doohan,Alpine,19.0,0
+3,Japanese Grand Prix,Lance Stroll,Aston Martin,20.0,0
+4,Bahrain Grand Prix,Oscar Piastri,McLaren,1.0,1
+4,Bahrain Grand Prix,George Russell,Mercedes,2.0,1
+4,Bahrain Grand Prix,Charles Leclerc,Ferrari,3.0,1
+4,Bahrain Grand Prix,Kimi Antonelli,Mercedes,4.0,1
+4,Bahrain Grand Prix,Pierre Gasly,Alpine,5.0,1
+4,Bahrain Grand Prix,Lando Norris,McLaren,6.0,1
+4,Bahrain Grand Prix,Max Verstappen,Red Bull Racing,7.0,1
+4,Bahrain Grand Prix,Carlos Sainz,Williams,8.0,1
+4,Bahrain Grand Prix,Lewis Hamilton,Ferrari,9.0,1
+4,Bahrain Grand Prix,Yuki Tsunoda,Red Bull Racing,10.0,1
+4,Bahrain Grand Prix,Jack Doohan,Alpine,11.0,0
+4,Bahrain Grand Prix,Isack Hadjar,Racing Bulls,12.0,0
+4,Bahrain Grand Prix,Fernando Alonso,Aston Martin,13.0,0
+4,Bahrain Grand Prix,Esteban Ocon,Haas F1 Team,14.0,0
+4,Bahrain Grand Prix,Alexander Albon,Williams,15.0,0
+4,Bahrain Grand Prix,Nico Hulkenberg,Kick Sauber,16.0,0
+4,Bahrain Grand Prix,Liam Lawson,Racing Bulls,17.0,0
+4,Bahrain Grand Prix,Gabriel Bortoleto,Kick Sauber,18.0,0
+4,Bahrain Grand Prix,Lance Stroll,Aston Martin,19.0,0
+4,Bahrain Grand Prix,Oliver Bearman,Haas F1 Team,20.0,0
+5,Saudi Arabian Grand Prix,Max Verstappen,Red Bull Racing,1.0,1
+5,Saudi Arabian Grand Prix,Oscar Piastri,McLaren,2.0,1
+5,Saudi Arabian Grand Prix,George Russell,Mercedes,3.0,1
+5,Saudi Arabian Grand Prix,Charles Leclerc,Ferrari,4.0,1
+5,Saudi Arabian Grand Prix,Kimi Antonelli,Mercedes,5.0,1
+5,Saudi Arabian Grand Prix,Carlos Sainz,Williams,6.0,1
+5,Saudi Arabian Grand Prix,Lewis Hamilton,Ferrari,7.0,1
+5,Saudi Arabian Grand Prix,Yuki Tsunoda,Red Bull Racing,8.0,1
+5,Saudi Arabian Grand Prix,Pierre Gasly,Alpine,9.0,1
+5,Saudi Arabian Grand Prix,Lando Norris,McLaren,10.0,0
+5,Saudi Arabian Grand Prix,Alexander Albon,Williams,11.0,0
+5,Saudi Arabian Grand Prix,Liam Lawson,Racing Bulls,12.0,0
+5,Saudi Arabian Grand Prix,Fernando Alonso,Aston Martin,13.0,0
+5,Saudi Arabian Grand Prix,Isack Hadjar,Racing Bulls,14.0,0
+5,Saudi Arabian Grand Prix,Oliver Bearman,Haas F1 Team,15.0,0
+5,Saudi Arabian Grand Prix,Lance Stroll,Aston Martin,16.0,0
+5,Saudi Arabian Grand Prix,Jack Doohan,Alpine,17.0,0
+5,Saudi Arabian Grand Prix,Nico Hulkenberg,Kick Sauber,18.0,0
+5,Saudi Arabian Grand Prix,Esteban Ocon,Haas F1 Team,19.0,0
+5,Saudi Arabian Grand Prix,Gabriel Bortoleto,Kick Sauber,20.0,0
+6,Miami Grand Prix,Max Verstappen,Red Bull Racing,1.0,1
+6,Miami Grand Prix,Lando Norris,McLaren,2.0,1
+6,Miami Grand Prix,Kimi Antonelli,Mercedes,3.0,1
+6,Miami Grand Prix,Oscar Piastri,McLaren,4.0,1
+6,Miami Grand Prix,George Russell,Mercedes,5.0,1
+6,Miami Grand Prix,Carlos Sainz,Williams,6.0,1
+6,Miami Grand Prix,Alexander Albon,Williams,7.0,1
+6,Miami Grand Prix,Charles Leclerc,Ferrari,8.0,1
+6,Miami Grand Prix,Esteban Ocon,Haas F1 Team,9.0,1
+6,Miami Grand Prix,Yuki Tsunoda,Red Bull Racing,10.0,1
+6,Miami Grand Prix,Isack Hadjar,Racing Bulls,11.0,0
+6,Miami Grand Prix,Lewis Hamilton,Ferrari,12.0,0
+6,Miami Grand Prix,Gabriel Bortoleto,Kick Sauber,13.0,0
+6,Miami Grand Prix,Jack Doohan,Alpine,14.0,0
+6,Miami Grand Prix,Liam Lawson,Racing Bulls,15.0,0
+6,Miami Grand Prix,Nico Hulkenberg,Kick Sauber,16.0,0
+6,Miami Grand Prix,Fernando Alonso,Aston Martin,17.0,0
+6,Miami Grand Prix,Pierre Gasly,Alpine,18.0,0
+6,Miami Grand Prix,Lance Stroll,Aston Martin,19.0,0
+6,Miami Grand Prix,Oliver Bearman,Haas F1 Team,20.0,0
+7,Emilia Romagna Grand Prix,Oscar Piastri,McLaren,1.0,1
+7,Emilia Romagna Grand Prix,Max Verstappen,Red Bull Racing,2.0,1
+7,Emilia Romagna Grand Prix,George Russell,Mercedes,3.0,1
+7,Emilia Romagna Grand Prix,Lando Norris,McLaren,4.0,1
+7,Emilia Romagna Grand Prix,Fernando Alonso,Aston Martin,5.0,1
+7,Emilia Romagna Grand Prix,Carlos Sainz,Williams,6.0,1
+7,Emilia Romagna Grand Prix,Alexander Albon,Williams,7.0,1
+7,Emilia Romagna Grand Prix,Lance Stroll,Aston Martin,8.0,1
+7,Emilia Romagna Grand Prix,Isack Hadjar,Racing Bulls,9.0,1
+7,Emilia Romagna Grand Prix,Pierre Gasly,Alpine,10.0,1
+7,Emilia Romagna Grand Prix,Charles Leclerc,Ferrari,11.0,0
+7,Emilia Romagna Grand Prix,Lewis Hamilton,Ferrari,12.0,0
+7,Emilia Romagna Grand Prix,Kimi Antonelli,Mercedes,13.0,0
+7,Emilia Romagna Grand Prix,Gabriel Bortoleto,Kick Sauber,14.0,0
+7,Emilia Romagna Grand Prix,Franco Colapinto,Alpine,15.0,0
+7,Emilia Romagna Grand Prix,Liam Lawson,Racing Bulls,16.0,0
+7,Emilia Romagna Grand Prix,Nico Hulkenberg,Kick Sauber,17.0,0
+7,Emilia Romagna Grand Prix,Esteban Ocon,Haas F1 Team,18.0,0
+7,Emilia Romagna Grand Prix,Oliver Bearman,Haas F1 Team,19.0,0
+7,Emilia Romagna Grand Prix,Yuki Tsunoda,Red Bull Racing,20.0,0
+8,Monaco Grand Prix,Lando Norris,McLaren,1.0,1
+8,Monaco Grand Prix,Charles Leclerc,Ferrari,2.0,1
+8,Monaco Grand Prix,Oscar Piastri,McLaren,3.0,1
+8,Monaco Grand Prix,Lewis Hamilton,Ferrari,4.0,1
+8,Monaco Grand Prix,Max Verstappen,Red Bull Racing,5.0,1
+8,Monaco Grand Prix,Isack Hadjar,Racing Bulls,6.0,1
+8,Monaco Grand Prix,Fernando Alonso,Aston Martin,7.0,1
+8,Monaco Grand Prix,Esteban Ocon,Haas F1 Team,8.0,1
+8,Monaco Grand Prix,Liam Lawson,Racing Bulls,9.0,1
+8,Monaco Grand Prix,Alexander Albon,Williams,10.0,1
+8,Monaco Grand Prix,Carlos Sainz,Williams,11.0,0
+8,Monaco Grand Prix,Yuki Tsunoda,Red Bull Racing,12.0,0
+8,Monaco Grand Prix,Nico Hulkenberg,Kick Sauber,13.0,0
+8,Monaco Grand Prix,George Russell,Mercedes,14.0,0
+8,Monaco Grand Prix,Kimi Antonelli,Mercedes,15.0,0
+8,Monaco Grand Prix,Gabriel Bortoleto,Kick Sauber,16.0,0
+8,Monaco Grand Prix,Oliver Bearman,Haas F1 Team,17.0,0
+8,Monaco Grand Prix,Pierre Gasly,Alpine,18.0,0
+8,Monaco Grand Prix,Lance Stroll,Aston Martin,19.0,0
+8,Monaco Grand Prix,Franco Colapinto,Alpine,20.0,0
+9,Spanish Grand Prix,Oscar Piastri,McLaren,1.0,1
+9,Spanish Grand Prix,Lando Norris,McLaren,2.0,1
+9,Spanish Grand Prix,Max Verstappen,Red Bull Racing,3.0,1
+9,Spanish Grand Prix,George Russell,Mercedes,4.0,1
+9,Spanish Grand Prix,Lewis Hamilton,Ferrari,5.0,1
+9,Spanish Grand Prix,Kimi Antonelli,Mercedes,6.0,1
+9,Spanish Grand Prix,Charles Leclerc,Ferrari,7.0,1
+9,Spanish Grand Prix,Pierre Gasly,Alpine,8.0,1
+9,Spanish Grand Prix,Isack Hadjar,Racing Bulls,9.0,1
+9,Spanish Grand Prix,Fernando Alonso,Aston Martin,10.0,1
+9,Spanish Grand Prix,Alexander Albon,Williams,11.0,0
+9,Spanish Grand Prix,Gabriel Bortoleto,Kick Sauber,12.0,0
+9,Spanish Grand Prix,Liam Lawson,Racing Bulls,13.0,0
+9,Spanish Grand Prix,Lance Stroll,Aston Martin,14.0,0
+9,Spanish Grand Prix,Oliver Bearman,Haas F1 Team,15.0,0
+9,Spanish Grand Prix,Nico Hulkenberg,Kick Sauber,16.0,0
+9,Spanish Grand Prix,Esteban Ocon,Haas F1 Team,17.0,0
+9,Spanish Grand Prix,Carlos Sainz,Williams,18.0,0
+9,Spanish Grand Prix,Franco Colapinto,Alpine,19.0,0
+9,Spanish Grand Prix,Yuki Tsunoda,Red Bull Racing,20.0,0
+10,Canadian Grand Prix,George Russell,Mercedes,1.0,1
+10,Canadian Grand Prix,Max Verstappen,Red Bull Racing,2.0,1
+10,Canadian Grand Prix,Oscar Piastri,McLaren,3.0,1
+10,Canadian Grand Prix,Kimi Antonelli,Mercedes,4.0,1
+10,Canadian Grand Prix,Lewis Hamilton,Ferrari,5.0,1
+10,Canadian Grand Prix,Fernando Alonso,Aston Martin,6.0,1
+10,Canadian Grand Prix,Lando Norris,McLaren,7.0,1
+10,Canadian Grand Prix,Charles Leclerc,Ferrari,8.0,1
+10,Canadian Grand Prix,Isack Hadjar,Racing Bulls,9.0,1
+10,Canadian Grand Prix,Alexander Albon,Williams,10.0,1
+10,Canadian Grand Prix,Yuki Tsunoda,Red Bull Racing,11.0,0
+10,Canadian Grand Prix,Franco Colapinto,Alpine,12.0,0
+10,Canadian Grand Prix,Nico Hulkenberg,Kick Sauber,13.0,0
+10,Canadian Grand Prix,Oliver Bearman,Haas F1 Team,14.0,0
+10,Canadian Grand Prix,Esteban Ocon,Haas F1 Team,15.0,0
+10,Canadian Grand Prix,Gabriel Bortoleto,Kick Sauber,16.0,0
+10,Canadian Grand Prix,Carlos Sainz,Williams,17.0,0
+10,Canadian Grand Prix,Lance Stroll,Aston Martin,18.0,0
+10,Canadian Grand Prix,Liam Lawson,Racing Bulls,19.0,0
+10,Canadian Grand Prix,Pierre Gasly,Alpine,20.0,0
+11,Austrian Grand Prix,Lando Norris,McLaren,1.0,1
+11,Austrian Grand Prix,Charles Leclerc,Ferrari,2.0,1
+11,Austrian Grand Prix,Oscar Piastri,McLaren,3.0,1
+11,Austrian Grand Prix,Lewis Hamilton,Ferrari,4.0,1
+11,Austrian Grand Prix,George Russell,Mercedes,5.0,1
+11,Austrian Grand Prix,Liam Lawson,Racing Bulls,6.0,1
+11,Austrian Grand Prix,Max Verstappen,Red Bull Racing,7.0,1
+11,Austrian Grand Prix,Gabriel Bortoleto,Kick Sauber,8.0,1
+11,Austrian Grand Prix,Kimi Antonelli,Mercedes,9.0,1
+11,Austrian Grand Prix,Pierre Gasly,Alpine,10.0,1
+11,Austrian Grand Prix,Fernando Alonso,Aston Martin,11.0,0
+11,Austrian Grand Prix,Alexander Albon,Williams,12.0,0
+11,Austrian Grand Prix,Isack Hadjar,Racing Bulls,13.0,0
+11,Austrian Grand Prix,Franco Colapinto,Alpine,14.0,0
+11,Austrian Grand Prix,Oliver Bearman,Haas F1 Team,15.0,0
+11,Austrian Grand Prix,Lance Stroll,Aston Martin,16.0,0
+11,Austrian Grand Prix,Esteban Ocon,Haas F1 Team,17.0,0
+11,Austrian Grand Prix,Yuki Tsunoda,Red Bull Racing,18.0,0
+11,Austrian Grand Prix,Carlos Sainz,Williams,19.0,0
+11,Austrian Grand Prix,Nico Hulkenberg,Kick Sauber,20.0,0
+12,British Grand Prix,Max Verstappen,Red Bull Racing,1.0,1
+12,British Grand Prix,Oscar Piastri,McLaren,2.0,1
+12,British Grand Prix,Lando Norris,McLaren,3.0,1
+12,British Grand Prix,George Russell,Mercedes,4.0,1
+12,British Grand Prix,Lewis Hamilton,Ferrari,5.0,1
+12,British Grand Prix,Charles Leclerc,Ferrari,6.0,1
+12,British Grand Prix,Kimi Antonelli,Mercedes,7.0,1
+12,British Grand Prix,Oliver Bearman,Haas F1 Team,8.0,1
+12,British Grand Prix,Fernando Alonso,Aston Martin,9.0,1
+12,British Grand Prix,Pierre Gasly,Alpine,10.0,1
+12,British Grand Prix,Carlos Sainz,Williams,11.0,0
+12,British Grand Prix,Yuki Tsunoda,Red Bull Racing,12.0,0
+12,British Grand Prix,Isack Hadjar,Racing Bulls,13.0,0
+12,British Grand Prix,Alexander Albon,Williams,14.0,0
+12,British Grand Prix,Esteban Ocon,Haas F1 Team,15.0,0
+12,British Grand Prix,Liam Lawson,Racing Bulls,16.0,0
+12,British Grand Prix,Gabriel Bortoleto,Kick Sauber,17.0,0
+12,British Grand Prix,Lance Stroll,Aston Martin,18.0,0
+12,British Grand Prix,Nico Hulkenberg,Kick Sauber,19.0,0
+12,British Grand Prix,Franco Colapinto,Alpine,20.0,0
+13,Belgian Grand Prix,Lando Norris,McLaren,1.0,1
+13,Belgian Grand Prix,Oscar Piastri,McLaren,2.0,1
+13,Belgian Grand Prix,Charles Leclerc,Ferrari,3.0,1
+13,Belgian Grand Prix,Max Verstappen,Red Bull Racing,4.0,1
+13,Belgian Grand Prix,Alexander Albon,Williams,5.0,1
+13,Belgian Grand Prix,George Russell,Mercedes,6.0,1
+13,Belgian Grand Prix,Yuki Tsunoda,Red Bull Racing,7.0,1
+13,Belgian Grand Prix,Isack Hadjar,Racing Bulls,8.0,1
+13,Belgian Grand Prix,Liam Lawson,Racing Bulls,9.0,1
+13,Belgian Grand Prix,Gabriel Bortoleto,Kick Sauber,10.0,1
+13,Belgian Grand Prix,Esteban Ocon,Haas F1 Team,11.0,0
+13,Belgian Grand Prix,Oliver Bearman,Haas F1 Team,12.0,0
+13,Belgian Grand Prix,Pierre Gasly,Alpine,13.0,0
+13,Belgian Grand Prix,Nico Hulkenberg,Kick Sauber,14.0,0
+13,Belgian Grand Prix,Carlos Sainz,Williams,15.0,0
+13,Belgian Grand Prix,Lewis Hamilton,Ferrari,16.0,0
+13,Belgian Grand Prix,Franco Colapinto,Alpine,17.0,0
+13,Belgian Grand Prix,Kimi Antonelli,Mercedes,18.0,0
+13,Belgian Grand Prix,Fernando Alonso,Aston Martin,19.0,0
+13,Belgian Grand Prix,Lance Stroll,Aston Martin,20.0,0
+14,Hungarian Grand Prix,Charles Leclerc,Ferrari,1.0,1
+14,Hungarian Grand Prix,Oscar Piastri,McLaren,2.0,1
+14,Hungarian Grand Prix,Lando Norris,McLaren,3.0,1
+14,Hungarian Grand Prix,George Russell,Mercedes,4.0,1
+14,Hungarian Grand Prix,Fernando Alonso,Aston Martin,5.0,1
+14,Hungarian Grand Prix,Lance Stroll,Aston Martin,6.0,1
+14,Hungarian Grand Prix,Gabriel Bortoleto,Kick Sauber,7.0,1
+14,Hungarian Grand Prix,Max Verstappen,Red Bull Racing,8.0,1
+14,Hungarian Grand Prix,Liam Lawson,Racing Bulls,9.0,1
+14,Hungarian Grand Prix,Isack Hadjar,Racing Bulls,10.0,1
+14,Hungarian Grand Prix,Oliver Bearman,Haas F1 Team,11.0,0
+14,Hungarian Grand Prix,Lewis Hamilton,Ferrari,12.0,0
+14,Hungarian Grand Prix,Carlos Sainz,Williams,13.0,0
+14,Hungarian Grand Prix,Franco Colapinto,Alpine,14.0,0
+14,Hungarian Grand Prix,Kimi Antonelli,Mercedes,15.0,0
+14,Hungarian Grand Prix,Yuki Tsunoda,Red Bull Racing,16.0,0
+14,Hungarian Grand Prix,Pierre Gasly,Alpine,17.0,0
+14,Hungarian Grand Prix,Esteban Ocon,Haas F1 Team,18.0,0
+14,Hungarian Grand Prix,Nico Hulkenberg,Kick Sauber,19.0,0
+14,Hungarian Grand Prix,Alexander Albon,Williams,20.0,0
+15,Dutch Grand Prix,Oscar Piastri,McLaren,1.0,1
+15,Dutch Grand Prix,Lando Norris,McLaren,2.0,1
+15,Dutch Grand Prix,Max Verstappen,Red Bull Racing,3.0,1
+15,Dutch Grand Prix,Isack Hadjar,Racing Bulls,4.0,1
+15,Dutch Grand Prix,George Russell,Mercedes,5.0,1
+15,Dutch Grand Prix,Charles Leclerc,Ferrari,6.0,1
+15,Dutch Grand Prix,Lewis Hamilton,Ferrari,7.0,1
+15,Dutch Grand Prix,Liam Lawson,Racing Bulls,8.0,1
+15,Dutch Grand Prix,Carlos Sainz,Williams,9.0,1
+15,Dutch Grand Prix,Fernando Alonso,Aston Martin,10.0,1
+15,Dutch Grand Prix,Kimi Antonelli,Mercedes,11.0,0
+15,Dutch Grand Prix,Yuki Tsunoda,Red Bull Racing,12.0,0
+15,Dutch Grand Prix,Gabriel Bortoleto,Kick Sauber,13.0,0
+15,Dutch Grand Prix,Pierre Gasly,Alpine,14.0,0
+15,Dutch Grand Prix,Alexander Albon,Williams,15.0,0
+15,Dutch Grand Prix,Franco Colapinto,Alpine,16.0,0
+15,Dutch Grand Prix,Nico Hulkenberg,Kick Sauber,17.0,0
+15,Dutch Grand Prix,Esteban Ocon,Haas F1 Team,18.0,0
+15,Dutch Grand Prix,Oliver Bearman,Haas F1 Team,19.0,0
+15,Dutch Grand Prix,Lance Stroll,Aston Martin,20.0,0
+16,Italian Grand Prix,Max Verstappen,Red Bull Racing,1.0,1
+16,Italian Grand Prix,Lando Norris,McLaren,2.0,1
+16,Italian Grand Prix,Oscar Piastri,McLaren,3.0,1
+16,Italian Grand Prix,Charles Leclerc,Ferrari,4.0,1
+16,Italian Grand Prix,Lewis Hamilton,Ferrari,5.0,1
+16,Italian Grand Prix,George Russell,Mercedes,6.0,1
+16,Italian Grand Prix,Kimi Antonelli,Mercedes,7.0,1
+16,Italian Grand Prix,Gabriel Bortoleto,Kick Sauber,8.0,1
+16,Italian Grand Prix,Fernando Alonso,Aston Martin,9.0,1
+16,Italian Grand Prix,Yuki Tsunoda,Red Bull Racing,10.0,1
+16,Italian Grand Prix,Oliver Bearman,Haas F1 Team,11.0,0
+16,Italian Grand Prix,Nico Hulkenberg,Kick Sauber,12.0,0
+16,Italian Grand Prix,Carlos Sainz,Williams,13.0,0
+16,Italian Grand Prix,Alexander Albon,Williams,14.0,0
+16,Italian Grand Prix,Esteban Ocon,Haas F1 Team,15.0,0
+16,Italian Grand Prix,Isack Hadjar,Racing Bulls,16.0,0
+16,Italian Grand Prix,Lance Stroll,Aston Martin,17.0,0
+16,Italian Grand Prix,Franco Colapinto,Alpine,18.0,0
+16,Italian Grand Prix,Pierre Gasly,Alpine,19.0,0
+16,Italian Grand Prix,Liam Lawson,Racing Bulls,20.0,0
+17,Azerbaijan Grand Prix,Max Verstappen,Red Bull Racing,1.0,1
+17,Azerbaijan Grand Prix,Carlos Sainz,Williams,2.0,1
+17,Azerbaijan Grand Prix,Liam Lawson,Racing Bulls,3.0,1
+17,Azerbaijan Grand Prix,Kimi Antonelli,Mercedes,4.0,1
+17,Azerbaijan Grand Prix,George Russell,Mercedes,5.0,1
+17,Azerbaijan Grand Prix,Yuki Tsunoda,Red Bull Racing,6.0,1
+17,Azerbaijan Grand Prix,Lando Norris,McLaren,7.0,1
+17,Azerbaijan Grand Prix,Isack Hadjar,Racing Bulls,8.0,1
+17,Azerbaijan Grand Prix,Oscar Piastri,McLaren,9.0,0
+17,Azerbaijan Grand Prix,Charles Leclerc,Ferrari,10.0,0
+17,Azerbaijan Grand Prix,Fernando Alonso,Aston Martin,11.0,0
+17,Azerbaijan Grand Prix,Lewis Hamilton,Ferrari,12.0,0
+17,Azerbaijan Grand Prix,Gabriel Bortoleto,Kick Sauber,13.0,0
+17,Azerbaijan Grand Prix,Lance Stroll,Aston Martin,14.0,0
+17,Azerbaijan Grand Prix,Oliver Bearman,Haas F1 Team,15.0,0
+17,Azerbaijan Grand Prix,Franco Colapinto,Alpine,16.0,0
+17,Azerbaijan Grand Prix,Nico Hulkenberg,Kick Sauber,17.0,0
+17,Azerbaijan Grand Prix,Pierre Gasly,Alpine,18.0,0
+17,Azerbaijan Grand Prix,Alexander Albon,Williams,19.0,0
+17,Azerbaijan Grand Prix,Esteban Ocon,Haas F1 Team,20.0,0
+18,Singapore Grand Prix,George Russell,Mercedes,1.0,1
+18,Singapore Grand Prix,Max Verstappen,Red Bull Racing,2.0,1
+18,Singapore Grand Prix,Oscar Piastri,McLaren,3.0,1
+18,Singapore Grand Prix,Kimi Antonelli,Mercedes,4.0,1
+18,Singapore Grand Prix,Lando Norris,McLaren,5.0,1
+18,Singapore Grand Prix,Lewis Hamilton,Ferrari,6.0,1
+18,Singapore Grand Prix,Charles Leclerc,Ferrari,7.0,1
+18,Singapore Grand Prix,Isack Hadjar,Racing Bulls,8.0,1
+18,Singapore Grand Prix,Oliver Bearman,Haas F1 Team,9.0,1
+18,Singapore Grand Prix,Fernando Alonso,Aston Martin,10.0,1
+18,Singapore Grand Prix,Nico Hulkenberg,Kick Sauber,11.0,0
+18,Singapore Grand Prix,Liam Lawson,Racing Bulls,12.0,0
+18,Singapore Grand Prix,Yuki Tsunoda,Red Bull Racing,13.0,0
+18,Singapore Grand Prix,Gabriel Bortoleto,Kick Sauber,14.0,0
+18,Singapore Grand Prix,Lance Stroll,Aston Martin,15.0,0
+18,Singapore Grand Prix,Franco Colapinto,Alpine,16.0,0
+18,Singapore Grand Prix,Esteban Ocon,Haas F1 Team,17.0,0
+18,Singapore Grand Prix,Pierre Gasly,Alpine,18.0,0
+18,Singapore Grand Prix,Alexander Albon,Williams,19.0,0
+18,Singapore Grand Prix,Carlos Sainz,Williams,20.0,0
+19,United States Grand Prix,Max Verstappen,Red Bull Racing,1.0,1
+19,United States Grand Prix,Lando Norris,McLaren,2.0,1
+19,United States Grand Prix,Charles Leclerc,Ferrari,3.0,1
+19,United States Grand Prix,George Russell,Mercedes,4.0,1
+19,United States Grand Prix,Lewis Hamilton,Ferrari,5.0,1
+19,United States Grand Prix,Oscar Piastri,McLaren,6.0,1
+19,United States Grand Prix,Kimi Antonelli,Mercedes,7.0,1
+19,United States Grand Prix,Oliver Bearman,Haas F1 Team,8.0,1
+19,United States Grand Prix,Carlos Sainz,Williams,9.0,1
+19,United States Grand Prix,Fernando Alonso,Aston Martin,10.0,1
+19,United States Grand Prix,Nico Hulkenberg,Kick Sauber,11.0,0
+19,United States Grand Prix,Liam Lawson,Racing Bulls,12.0,0
+19,United States Grand Prix,Yuki Tsunoda,Red Bull Racing,13.0,0
+19,United States Grand Prix,Pierre Gasly,Alpine,14.0,0
+19,United States Grand Prix,Franco Colapinto,Alpine,15.0,0
+19,United States Grand Prix,Gabriel Bortoleto,Kick Sauber,16.0,0
+19,United States Grand Prix,Esteban Ocon,Haas F1 Team,17.0,0
+19,United States Grand Prix,Lance Stroll,Aston Martin,18.0,0
+19,United States Grand Prix,Alexander Albon,Williams,19.0,0
+19,United States Grand Prix,Isack Hadjar,Racing Bulls,20.0,0
+20,Mexico City Grand Prix,Lando Norris,McLaren,1.0,1
+20,Mexico City Grand Prix,Charles Leclerc,Ferrari,2.0,1
+20,Mexico City Grand Prix,Lewis Hamilton,Ferrari,3.0,1
+20,Mexico City Grand Prix,George Russell,Mercedes,4.0,1
+20,Mexico City Grand Prix,Max Verstappen,Red Bull Racing,5.0,1
+20,Mexico City Grand Prix,Kimi Antonelli,Mercedes,6.0,1
+20,Mexico City Grand Prix,Carlos Sainz,Williams,7.0,1
+20,Mexico City Grand Prix,Oscar Piastri,McLaren,8.0,1
+20,Mexico City Grand Prix,Isack Hadjar,Racing Bulls,9.0,1
+20,Mexico City Grand Prix,Oliver Bearman,Haas F1 Team,10.0,1
+20,Mexico City Grand Prix,Yuki Tsunoda,Red Bull Racing,11.0,0
+20,Mexico City Grand Prix,Esteban Ocon,Haas F1 Team,12.0,0
+20,Mexico City Grand Prix,Nico Hulkenberg,Kick Sauber,13.0,0
+20,Mexico City Grand Prix,Fernando Alonso,Aston Martin,14.0,0
+20,Mexico City Grand Prix,Liam Lawson,Racing Bulls,15.0,0
+20,Mexico City Grand Prix,Gabriel Bortoleto,Kick Sauber,16.0,0
+20,Mexico City Grand Prix,Alexander Albon,Williams,17.0,0
+20,Mexico City Grand Prix,Pierre Gasly,Alpine,18.0,0
+20,Mexico City Grand Prix,Lance Stroll,Aston Martin,19.0,0
+20,Mexico City Grand Prix,Franco Colapinto,Alpine,20.0,0
+21,São Paulo Grand Prix,Lando Norris,McLaren,1.0,1
+21,São Paulo Grand Prix,Kimi Antonelli,Mercedes,2.0,1
+21,São Paulo Grand Prix,Charles Leclerc,Ferrari,3.0,1
+21,São Paulo Grand Prix,Oscar Piastri,McLaren,4.0,1
+21,São Paulo Grand Prix,Isack Hadjar,Racing Bulls,5.0,1
+21,São Paulo Grand Prix,George Russell,Mercedes,6.0,1
+21,São Paulo Grand Prix,Liam Lawson,Racing Bulls,7.0,1
+21,São Paulo Grand Prix,Oliver Bearman,Haas F1 Team,8.0,1
+21,São Paulo Grand Prix,Pierre Gasly,Alpine,9.0,1
+21,São Paulo Grand Prix,Nico Hulkenberg,Kick Sauber,10.0,1
+21,São Paulo Grand Prix,Fernando Alonso,Aston Martin,11.0,0
+21,São Paulo Grand Prix,Alexander Albon,Williams,12.0,0
+21,São Paulo Grand Prix,Lewis Hamilton,Ferrari,13.0,0
+21,São Paulo Grand Prix,Lance Stroll,Aston Martin,14.0,0
+21,São Paulo Grand Prix,Carlos Sainz,Williams,15.0,0
+21,São Paulo Grand Prix,Max Verstappen,Red Bull Racing,16.0,0
+21,São Paulo Grand Prix,Esteban Ocon,Haas F1 Team,17.0,0
+21,São Paulo Grand Prix,Franco Colapinto,Alpine,18.0,0
+21,São Paulo Grand Prix,Yuki Tsunoda,Red Bull Racing,19.0,0
+21,São Paulo Grand Prix,Gabriel Bortoleto,Kick Sauber,,0
+22,Las Vegas Grand Prix,Lando Norris,McLaren,1.0,1
+22,Las Vegas Grand Prix,Max Verstappen,Red Bull Racing,2.0,1
+22,Las Vegas Grand Prix,Carlos Sainz,Williams,3.0,1
+22,Las Vegas Grand Prix,George Russell,Mercedes,4.0,1
+22,Las Vegas Grand Prix,Oscar Piastri,McLaren,5.0,1
+22,Las Vegas Grand Prix,Liam Lawson,Racing Bulls,6.0,1
+22,Las Vegas Grand Prix,Fernando Alonso,Aston Martin,7.0,1
+22,Las Vegas Grand Prix,Isack Hadjar,Racing Bulls,8.0,1
+22,Las Vegas Grand Prix,Charles Leclerc,Ferrari,9.0,1
+22,Las Vegas Grand Prix,Pierre Gasly,Alpine,10.0,1
+22,Las Vegas Grand Prix,Nico Hulkenberg,Kick Sauber,11.0,0
+22,Las Vegas Grand Prix,Lance Stroll,Aston Martin,12.0,0
+22,Las Vegas Grand Prix,Esteban Ocon,Haas F1 Team,13.0,0
+22,Las Vegas Grand Prix,Oliver Bearman,Haas F1 Team,14.0,0
+22,Las Vegas Grand Prix,Franco Colapinto,Alpine,15.0,0
+22,Las Vegas Grand Prix,Alexander Albon,Williams,16.0,0
+22,Las Vegas Grand Prix,Kimi Antonelli,Mercedes,17.0,0
+22,Las Vegas Grand Prix,Gabriel Bortoleto,Kick Sauber,18.0,0
+22,Las Vegas Grand Prix,Yuki Tsunoda,Red Bull Racing,19.0,0
+22,Las Vegas Grand Prix,Lewis Hamilton,Ferrari,20.0,0
+23,Qatar Grand Prix,Oscar Piastri,McLaren,1.0,1
+23,Qatar Grand Prix,Lando Norris,McLaren,2.0,1
+23,Qatar Grand Prix,Max Verstappen,Red Bull Racing,3.0,1
+23,Qatar Grand Prix,George Russell,Mercedes,4.0,1
+23,Qatar Grand Prix,Kimi Antonelli,Mercedes,5.0,1
+23,Qatar Grand Prix,Isack Hadjar,Racing Bulls,6.0,1
+23,Qatar Grand Prix,Carlos Sainz,Williams,7.0,1
+23,Qatar Grand Prix,Fernando Alonso,Aston Martin,8.0,1
+23,Qatar Grand Prix,Pierre Gasly,Alpine,9.0,1
+23,Qatar Grand Prix,Charles Leclerc,Ferrari,10.0,1
+23,Qatar Grand Prix,Nico Hulkenberg,Kick Sauber,11.0,0
+23,Qatar Grand Prix,Liam Lawson,Racing Bulls,12.0,0
+23,Qatar Grand Prix,Oliver Bearman,Haas F1 Team,13.0,0
+23,Qatar Grand Prix,Gabriel Bortoleto,Kick Sauber,14.0,0
+23,Qatar Grand Prix,Alexander Albon,Williams,15.0,0
+23,Qatar Grand Prix,Yuki Tsunoda,Red Bull Racing,16.0,0
+23,Qatar Grand Prix,Esteban Ocon,Haas F1 Team,17.0,0
+23,Qatar Grand Prix,Lewis Hamilton,Ferrari,18.0,0
+23,Qatar Grand Prix,Lance Stroll,Aston Martin,19.0,0
+23,Qatar Grand Prix,Franco Colapinto,Alpine,20.0,0

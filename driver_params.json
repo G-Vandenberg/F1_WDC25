@@ -1,65 +1,200 @@
 {
-  "Lando Norris": {
-    "mu_points": 17.771621399416237,
-    "sigma_points": 9.094194699834935,
-    "dnf_prob": 0.05,
-    "quali_strength": 0.3331868256097805,
+  "Alexander Albon": {
+    "mu_points": 1.069197229879502,
+    "sigma_points": 3.0614582193322812,
+    "dnf_prob": 0.1686923076923077,
+    "quali_strength": 0.06281440786269385,
     "track_similarity": 0.22190549347185734,
-    "upgrade_score": 0.01608695652173913,
-    "pit_perf": -2.3500000000000005
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.3
   },
-  "Oscar Piastri": {
-    "mu_points": 10.467927830980171,
-    "sigma_points": 6.454575677506553,
-    "dnf_prob": 0.05,
-    "quali_strength": 0.175355740064952,
-    "track_similarity": 0.22190549347185734,
-    "upgrade_score": 0.01608695652173913,
-    "pit_perf": -2.3500000000000005
-  },
-  "Max Verstappen": {
-    "mu_points": 29.684738007553356,
-    "sigma_points": 4.427936764056312,
-    "dnf_prob": 0.011538461538461537,
-    "quali_strength": 0.5000716738909609,
-    "track_similarity": 0.22190549347185734,
-    "upgrade_score": 0.009565217391304347,
-    "pit_perf": -2.200000000000001
-  },
-  "George Russell": {
-    "mu_points": 11.449989033099234,
-    "sigma_points": 4.044243496221579,
-    "dnf_prob": 0.011538461538461537,
-    "quali_strength": 0.191937100511831,
-    "track_similarity": 0.22190549347185734,
-    "upgrade_score": 0.005652173913043478,
-    "pit_perf": -2.450000000000001
-  },
-  "Kimi Antonelli": {
-    "mu_points": 9.46376690496471,
-    "sigma_points": 5.7722637514507,
-    "dnf_prob": 0.011538461538461537,
-    "quali_strength": 0.14787005599403596,
-    "track_similarity": 0.22190549347185734,
-    "upgrade_score": 0.005652173913043478,
-    "pit_perf": -2.450000000000001
-  },
-  "Charles Leclerc": {
-    "mu_points": 10.577616942248945,
-    "sigma_points": 6.9260130688827575,
-    "dnf_prob": 0.05,
-    "quali_strength": 0.1624681167219797,
-    "track_similarity": 0.22190549347185734,
-    "upgrade_score": 0.005652173913043478,
-    "pit_perf": -2.549999999999999
+  "Andrea Kimi Antonelli": {
+    "mu_points": 11.332134057787295,
+    "sigma_points": 3.3442499999999997,
+    "dnf_prob": 0.0765,
+    "quali_strength": 0.06060606060606061,
+    "track_similarity": 0.0,
+    "variance_weather": 0.13,
+    "engine_risk": 0.3
   },
   "Carlos Sainz": {
-    "mu_points": 4.672850041409744,
-    "sigma_points": 7.309129932674052,
-    "dnf_prob": 0.08846153846153845,
-    "quali_strength": 0.08282550728892736,
+    "mu_points": 5.966387507965672,
+    "sigma_points": 8.84688378878012,
+    "dnf_prob": 0.22641483516483518,
+    "quali_strength": 0.10430977340743049,
     "track_similarity": 0.22190549347185734,
-    "upgrade_score": 0.0008695652173913044,
-    "pit_perf": -2.700000000000001
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.5267857142857143
+  },
+  "Charles Leclerc": {
+    "mu_points": 8.608363132851665,
+    "sigma_points": 7.531229964326753,
+    "dnf_prob": 0.15285164835164836,
+    "quali_strength": 0.14654675381166204,
+    "track_similarity": 0.22190549347185734,
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.7607142857142858
+  },
+  "Esteban Ocon": {
+    "mu_points": 0.8996590482085545,
+    "sigma_points": 2.0,
+    "dnf_prob": 0.051000000000000004,
+    "quali_strength": 0.06179763148461276,
+    "track_similarity": 0.22190549347185734,
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.3
+  },
+  "Fernando Alonso": {
+    "mu_points": 2.605008249898657,
+    "sigma_points": 3.856467733964347,
+    "dnf_prob": 0.20792307692307693,
+    "quali_strength": 0.09880328212508004,
+    "track_similarity": 0.22190549347185734,
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.3
+  },
+  "Franco Colapinto": {
+    "mu_points": 0.2712406918122273,
+    "sigma_points": 2.0,
+    "dnf_prob": 0.0663,
+    "quali_strength": 0.055793729196428984,
+    "track_similarity": 0.22440011262427353,
+    "variance_weather": 0.14588235294117646,
+    "engine_risk": 0.3
+  },
+  "Gabriel Bortoleto": {
+    "mu_points": 0.7812218636179729,
+    "sigma_points": 2.0,
+    "dnf_prob": 0.20792307692307693,
+    "quali_strength": 0.07602576993597661,
+    "track_similarity": 0.22190549347185734,
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.3
+  },
+  "George Russell": {
+    "mu_points": 14.409968692485949,
+    "sigma_points": 5.769330547063534,
+    "dnf_prob": 0.012815934065934065,
+    "quali_strength": 0.208292654707091,
+    "track_similarity": 0.22190549347185734,
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.5267857142857143
+  },
+  "Isack Hadjar": {
+    "mu_points": 2.9026737279094013,
+    "sigma_points": 4.4895313355908835,
+    "dnf_prob": 0.12946153846153846,
+    "quali_strength": 0.10941976139969954,
+    "track_similarity": 0.22190549347185734,
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.3
+  },
+  "Jack Doohan": {
+    "mu_points": 0.0,
+    "sigma_points": 2.0,
+    "dnf_prob": 0.25,
+    "quali_strength": 0.06353794276892068,
+    "track_similarity": 0.0,
+    "variance_weather": 0.0575,
+    "engine_risk": 0.3
+  },
+  "Kimi Antonelli": {
+    "mu_points": 9.31336933588548,
+    "sigma_points": 7.938859336540092,
+    "dnf_prob": 0.2236,
+    "quali_strength": 0.12197663608437602,
+    "track_similarity": 0.22210691713382294,
+    "variance_weather": 0.12250000000000001,
+    "engine_risk": 1.0
+  },
+  "Lance Stroll": {
+    "mu_points": 0.6666188328537519,
+    "sigma_points": 2.0,
+    "dnf_prob": 0.09384,
+    "quali_strength": 0.06037417909652381,
+    "track_similarity": 0.22340250590513372,
+    "variance_weather": 0.12840909090909092,
+    "engine_risk": 0.3
+  },
+  "Lando Norris": {
+    "mu_points": 20.83819126747256,
+    "sigma_points": 11.079246148864627,
+    "dnf_prob": 0.1409752747252747,
+    "quali_strength": 0.38344039146560854,
+    "track_similarity": 0.22190549347185734,
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.5267857142857143
+  },
+  "Lewis Hamilton": {
+    "mu_points": 3.7372783340222204,
+    "sigma_points": 4.5761013327036535,
+    "dnf_prob": 0.12946153846153846,
+    "quali_strength": 0.07853822766739259,
+    "track_similarity": 0.22190549347185734,
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.3
+  },
+  "Liam Lawson": {
+    "mu_points": 2.2941546601956677,
+    "sigma_points": 3.7224621922751298,
+    "dnf_prob": 0.20792307692307693,
+    "quali_strength": 0.09244419000145211,
+    "track_similarity": 0.22190549347185734,
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.3
+  },
+  "Max Verstappen": {
+    "mu_points": 23.479651740063183,
+    "sigma_points": 6.760123925907439,
+    "dnf_prob": 0.06000000000000001,
+    "quali_strength": 0.1989310476437624,
+    "track_similarity": 0.22190549347185734,
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.75
+  },
+  "Nico Hulkenberg": {
+    "mu_points": 2.2019613779670846,
+    "sigma_points": 3.5978235755507315,
+    "dnf_prob": 0.1686923076923077,
+    "quali_strength": 0.07881551144968935,
+    "track_similarity": 0.22190549347185734,
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.3
+  },
+  "Oliver Bearman": {
+    "mu_points": 3.2669952662089754,
+    "sigma_points": 4.942104652101332,
+    "dnf_prob": 0.12946153846153846,
+    "quali_strength": 0.08179626059131151,
+    "track_similarity": 0.22190549347185734,
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.3
+  },
+  "Oscar Piastri": {
+    "mu_points": 13.680409403563793,
+    "sigma_points": 8.416982178670002,
+    "dnf_prob": 0.0982554945054945,
+    "quali_strength": 0.22427796364337002,
+    "track_similarity": 0.22190549347185734,
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.5267857142857143
+  },
+  "Pierre Gasly": {
+    "mu_points": 0.5649055760023208,
+    "sigma_points": 2.0,
+    "dnf_prob": 0.12946153846153846,
+    "quali_strength": 0.0767218283071704,
+    "track_similarity": 0.22190549347185734,
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.3
+  },
+  "Yuki Tsunoda": {
+    "mu_points": 1.3962674124105372,
+    "sigma_points": 2.4250488896569222,
+    "dnf_prob": 0.051000000000000004,
+    "quali_strength": 0.06524606714094087,
+    "track_similarity": 0.22190549347185734,
+    "variance_weather": 0.12282608695652175,
+    "engine_risk": 0.3
   }
 }
