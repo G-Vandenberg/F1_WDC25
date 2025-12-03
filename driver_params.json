@@ -1,0 +1,65 @@
+{
+  "Lando Norris": {
+    "mu_points": 17.771621399416237,
+    "sigma_points": 9.094194699834935,
+    "dnf_prob": 0.05,
+    "quali_strength": 0.3331868256097805,
+    "track_similarity": 0.22190549347185734,
+    "upgrade_score": 0.01608695652173913,
+    "pit_perf": -2.3500000000000005
+  },
+  "Oscar Piastri": {
+    "mu_points": 10.467927830980171,
+    "sigma_points": 6.454575677506553,
+    "dnf_prob": 0.05,
+    "quali_strength": 0.175355740064952,
+    "track_similarity": 0.22190549347185734,
+    "upgrade_score": 0.01608695652173913,
+    "pit_perf": -2.3500000000000005
+  },
+  "Max Verstappen": {
+    "mu_points": 29.684738007553356,
+    "sigma_points": 4.427936764056312,
+    "dnf_prob": 0.011538461538461537,
+    "quali_strength": 0.5000716738909609,
+    "track_similarity": 0.22190549347185734,
+    "upgrade_score": 0.009565217391304347,
+    "pit_perf": -2.200000000000001
+  },
+  "George Russell": {
+    "mu_points": 11.449989033099234,
+    "sigma_points": 4.044243496221579,
+    "dnf_prob": 0.011538461538461537,
+    "quali_strength": 0.191937100511831,
+    "track_similarity": 0.22190549347185734,
+    "upgrade_score": 0.005652173913043478,
+    "pit_perf": -2.450000000000001
+  },
+  "Kimi Antonelli": {
+    "mu_points": 9.46376690496471,
+    "sigma_points": 5.7722637514507,
+    "dnf_prob": 0.011538461538461537,
+    "quali_strength": 0.14787005599403596,
+    "track_similarity": 0.22190549347185734,
+    "upgrade_score": 0.005652173913043478,
+    "pit_perf": -2.450000000000001
+  },
+  "Charles Leclerc": {
+    "mu_points": 10.577616942248945,
+    "sigma_points": 6.9260130688827575,
+    "dnf_prob": 0.05,
+    "quali_strength": 0.1624681167219797,
+    "track_similarity": 0.22190549347185734,
+    "upgrade_score": 0.005652173913043478,
+    "pit_perf": -2.549999999999999
+  },
+  "Carlos Sainz": {
+    "mu_points": 4.672850041409744,
+    "sigma_points": 7.309129932674052,
+    "dnf_prob": 0.08846153846153845,
+    "quali_strength": 0.08282550728892736,
+    "track_similarity": 0.22190549347185734,
+    "upgrade_score": 0.0008695652173913044,
+    "pit_perf": -2.700000000000001
+  }
+}
