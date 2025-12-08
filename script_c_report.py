@@ -10,18 +10,21 @@ Output:
   - F1_WDC25_Report.pdf
 
 Structure:
-  1. Executive summary & key probabilities
-  2. Methodology, assumptions, and weighting
-  3. Data and parameter overview
-  4. Season points trajectories (Rounds 1–23)
-  5. Title contender parameter matrix (Script A outputs)
-  6. Parameter plots (μ, σ, DNF) across the grid
-  7. Finishing-position distributions for the 3 contenders
-  8. Abu Dhabi outcome probabilities and interpretation
+  1. Cover page
+  2. Executive summary & key probabilities
+  3. Methodology, assumptions, and weighting
+  4. Data and parameter overview
+  5. Season points trajectories (Rounds 1–23)
+  6. Title contender parameter matrix (Script A outputs)
+  7. Parameter plots (μ, σ, DNF) across the grid
+  8. Finishing-position distributions for the 3 contenders
+  9. Abu Dhabi outcome probabilities and interpretation
+ 10. Summary, limitations, and future improvements
 """
 
 from pathlib import Path
 import json
+from datetime import date
 
 import numpy as np
 import pandas as pd
@@ -49,6 +52,27 @@ BASE_POINTS = {
 
 # Smaller N for report generation (Script B can stay at 100k+)
 N_SIMS = 50_000
+
+# --- Team / driver colors (approximate F1 palette) ---
+
+DRIVER_COLORS = {
+    # McLaren
+    "Lando Norris": "#FF8700",
+    "Oscar Piastri": "#FF8700",
+    # Red Bull
+    "Max Verstappen": "#1E41FF",
+    # Mercedes (Russell, Antonelli)
+    "George Russell": "#00D2BE",
+    "Kimi Antonelli": "#00D2BE",
+    # Ferrari
+    "Charles Leclerc": "#DC0000",
+    # Williams (Sainz here in your what-if year)
+    "Carlos Sainz": "#005AFF",
+}
+
+
+def get_driver_color(driver: str) -> str:
+    return DRIVER_COLORS.get(driver, "#888888")
 
 
 # --------- DATA & SIMULATION ---------
@@ -125,9 +149,6 @@ def simulate_abu_from_params(params, base_points, n_sims=N_SIMS, seed=123):
         engine_risk = p.get("engine_risk", 0.3)  # 0 low, 1 high
 
         # Positional adjustment:
-        # - Better quali_strength => higher score
-        # - Better record at Abu-Dhabi-like tracks => higher score
-        # - High engine risk => small performance nerf
         strength[d] = (
             0.8 * (norm_qs - 1.0)
             + 1.5 * track_similarity
@@ -221,23 +242,72 @@ def simulate_abu_from_params(params, base_points, n_sims=N_SIMS, seed=123):
 # --------- PLOTTING / PAGES ---------
 
 
-def title_page(pdf, base_points, abu_win_probs, wdc_probs):
+def cover_page(pdf):
     fig = plt.figure(figsize=(8.27, 11.69))  # A4 portrait
     fig.clf()
     plt.axis("off")
 
     fig.text(
         0.5,
-        0.9,
-        "F1 2025 World Drivers’ Championship\nAbu Dhabi Decider — Quantitative Outlook",
+        0.75,
+        "F1 2025 World Drivers’ Championship\nAbu Dhabi Decider",
         ha="center",
-        va="top",
-        fontsize=18,
+        va="center",
+        fontsize=22,
         weight="bold",
     )
 
-    y = 0.8
-    line_height = 0.03
+    fig.text(
+        0.5,
+        0.58,
+        "A Monte Carlo-Based Quantitative Analysis\nof the Title Decider at Yas Marina Circuit",
+        ha="center",
+        va="center",
+        fontsize=12,
+    )
+
+    fig.text(
+        0.5,
+        0.40,
+        "Prepared by: <Author / Analyst>\nDate: {}".format(date.today().isoformat()),
+        ha="center",
+        va="center",
+        fontsize=10,
+    )
+
+    fig.text(
+        0.5,
+        0.25,
+        "This report combines race, qualifying, track, weather and engine-usage data\n"
+        "from Rounds 1–23 of the 2025 F1 season to estimate outcome probabilities\n"
+        "for the Abu Dhabi Grand Prix and the World Drivers’ Championship.",
+        ha="center",
+        va="center",
+        fontsize=9,
+    )
+
+    pdf.savefig(fig)
+    plt.close(fig)
+
+
+def title_page(pdf, base_points, abu_win_probs, wdc_probs):
+    """Executive summary page."""
+    fig = plt.figure(figsize=(8.27, 11.69))
+    fig.clf()
+    plt.axis("off")
+
+    fig.text(
+        0.5,
+        0.93,
+        "Executive Summary",
+        ha="center",
+        va="top",
+        fontsize=16,
+        weight="bold",
+    )
+
+    y = 0.85
+    line_height = 0.035
 
     fig.text(0.1, y, "Standing entering Abu Dhabi (Round 24):", fontsize=12, weight="bold")
     y -= line_height
@@ -263,13 +333,15 @@ def title_page(pdf, base_points, abu_win_probs, wdc_probs):
 
     y -= 2 * line_height
 
-    bullet_text = [
-        "This report summarizes a Monte Carlo-based assessment of the 2025 F1 World Drivers’ Championship",
-        "decider in Abu Dhabi. The model combines full-season race results (Rounds 1–23) with driver-level",
-        "parameters for pace, volatility, reliability, and circuit similarity to estimate the distribution of",
-        "outcomes for the Abu Dhabi Grand Prix and the resulting title probabilities.",
+    bullets = [
+        "The model uses full-season race results (Rounds 1–23), qualifying data,",
+        "track similarity to Yas Marina, weather conditions and engine-usage profiles.",
+        "",
+        "Driver-level parameters summarize underlying pace (μ), volatility (σ),",
+        "reliability (DNF probability) and circuit-specific performance. These inputs",
+        "feed a Monte Carlo simulation of the Abu Dhabi Grand Prix and resulting WDC.",
     ]
-    fig.text(0.1, y, "\n".join(bullet_text), fontsize=10, va="top")
+    fig.text(0.1, y, "\n".join(bullets), fontsize=10, va="top")
 
     pdf.savefig(fig)
     plt.close(fig)
@@ -290,14 +362,14 @@ def methodology_page(pdf):
         weight="bold",
     )
 
-    y = 0.9
+    y = 0.88
     lh = 0.03
 
     # Objective
     fig.text(0.1, y, "Objective", fontsize=12, weight="bold")
     y -= lh
     obj_lines = [
-        "Estimate the distribution of possible Abu Dhabi race results and resulting WDC standings,",
+        "Estimate the distribution of possible Abu Dhabi race results and WDC outcomes,",
         "conditional on performance observed over Rounds 1–23.",
     ]
     fig.text(0.12, y, "\n".join(obj_lines), fontsize=10, va="top")
@@ -308,10 +380,10 @@ def methodology_page(pdf):
     y -= lh
     data_lines = [
         "• Race classification (Rounds 1–23): finishing position, points, DNF/DSQ",
-        "• Qualifying results: grid position and Q3 participation",
-        "• Track features: similarity index to Yas Marina Circuit",
-        "• Weather descriptors: wind speed and humidity as proxies for race volatility",
-        "• Power unit usage: ICE, TC, MGU-H/K, ES, CE, EX summarized into an engine risk score",
+        "• Qualifying: grid position and Q3 participation",
+        "• Track: similarity index to Yas Marina Circuit",
+        "• Weather: wind speed and humidity as volatility proxies",
+        "• Engine usage: PU components summarized into an engine risk score",
     ]
     fig.text(0.12, y, "\n".join(data_lines), fontsize=10, va="top")
     y -= lh * (len(data_lines) + 1)
@@ -322,23 +394,23 @@ def methodology_page(pdf):
     param_lines = [
         "Each driver is summarized by:",
         "• μ_points — recency-weighted expected points in an Abu Dhabi-like race",
-        "• σ_points — volatility of race outcomes around μ_points",
-        "• DNF probability — non-finish risk, increased for higher engine risk",
+        "• σ_points — volatility around μ_points",
+        "• DNF probability — non-finish risk, increased with engine risk",
         "• Qualifying strength — normalized inverse grid position",
         "• Track similarity — performance on Yas Marina-like circuits",
-        "• Engine risk — normalized measure of power unit wear",
+        "• Engine risk — normalized measure of PU wear and usage",
     ]
     fig.text(0.12, y, "\n".join(param_lines), fontsize=10, va="top")
     y -= lh * (len(param_lines) + 1)
 
     # Weighting
-    fig.text(0.1, y, "Key Modeling Weights (Approximate Influence)", fontsize=12, weight="bold")
+    fig.text(0.1, y, "Approximate Relative Influence", fontsize=12, weight="bold")
     y -= lh
     weight_lines = [
-        "• μ_points: core performance driver (≈ 60% of score influence)",
-        "• σ_points and DNF probability: volatility and reliability (≈ 20–25%)",
-        "• Qualifying strength + track similarity: grid and circuit effects (≈ 10–15%)",
-        "• Engine risk: small but meaningful effect via DNF scaling and minor pace penalty (≈ 5–10%)",
+        "• μ_points: core performance driver (≈ 60%)",
+        "• σ_points & DNF probability: volatility and reliability (≈ 20–25%)",
+        "• Qualifying strength & track similarity: grid and circuit effects (≈ 10–15%)",
+        "• Engine risk: DNF scaling and mild pace penalty (≈ 5–10%)",
     ]
     fig.text(0.12, y, "\n".join(weight_lines), fontsize=10, va="top")
     y -= lh * (len(weight_lines) + 1)
@@ -347,14 +419,14 @@ def methodology_page(pdf):
     fig.text(0.1, y, "Simulation Framework (Scripts B/C)", fontsize=12, weight="bold")
     y -= lh
     sim_lines = [
-        "• Recency weights: w_round = exp(-λ · (R_max − round)), with λ = 0.25.",
-        "• μ_points is adjusted by qualifying strength, track similarity, and engine risk.",
-        "• DNF probability is Laplace-smoothed and scaled by engine risk, then clipped to 1–25%.",
+        "• Recency: w_round = exp(-λ · (R_max − round)), λ = 0.25.",
+        "• μ_points is adjusted by qualifying strength, track similarity and engine risk.",
+        "• DNF probability is Laplace-smoothed, scaled by engine risk, clipped to 1–25%.",
         "• Abu Dhabi performance score per driver:",
         "    score = Normal(μ_points, σ_points) + strength_adjustment,",
-        "    where strength_adjustment = 0.8 × (normalized quali − 1)",
-        "                              + 1.5 × track_similarity",
-        "                              − 0.3 × (engine_risk − 0.3).",
+        "    strength_adjustment = 0.8 × (normalized quali − 1)",
+        "                         + 1.5 × track_similarity",
+        "                         − 0.3 × (engine_risk − 0.3).",
         "• Drivers are ranked by score, points are allocated, and WDC outcomes are recorded.",
     ]
     fig.text(0.12, y, "\n".join(sim_lines), fontsize=10, va="top")
@@ -383,7 +455,7 @@ def data_overview_page(pdf, race, params):
     total_rows = len(race)
     unique_drivers = race["driver"].nunique()
 
-    y = 0.9
+    y = 0.88
     lh = 0.03
 
     fig.text(0.1, y, "Race dataset:", fontsize=12, weight="bold")
@@ -404,7 +476,7 @@ def data_overview_page(pdf, race, params):
         f"{'σ':>6s} "
         f"{'DNF':>7s} "
         f"{'eng_risk':>8s} "
-        f"{'q_strength':>10s} "
+        f"{'q_str':>8s} "
         f"{'track_sim':>10s}"
     )
     fig.text(0.12, y, header, fontsize=9, family="monospace")
@@ -422,7 +494,7 @@ def data_overview_page(pdf, race, params):
             f"{p['sigma_points']:6.2f} "
             f"{p['dnf_prob']:7.3f} "
             f"{p.get('engine_risk', 0.3):8.3f} "
-            f"{p['quali_strength']:10.3f} "
+            f"{p['quali_strength']:8.3f} "
             f"{p.get('track_similarity', 0.0):10.3f}"
         )
         fig.text(0.12, y, line_txt, fontsize=9, family="monospace")
@@ -449,10 +521,11 @@ def data_overview_page(pdf, race, params):
 
 
 def season_points_page(pdf, ts_data):
-    fig, ax = plt.subplots(figsize=(8.27, 5.5))
+    fig, ax = plt.subplots(figsize=(8.27, 11.69))
+    fig.subplots_adjust(top=0.85, bottom=0.15, left=0.12, right=0.95)
 
     for d, (rds, cps) in ts_data.items():
-        ax.plot(rds, cps, marker="o", label=d)
+        ax.plot(rds, cps, marker="o", label=d, color=get_driver_color(d))
 
     ax.set_title("Cumulative Points over 2025 Season (Rounds 1–23)")
     ax.set_xlabel("Round")
@@ -467,7 +540,7 @@ def season_points_page(pdf, ts_data):
 def contender_matrix_page(pdf, params, base_points):
     """
     Matrix with 3 drivers on Y and key Script A variables on X,
-    plus a brief explanation + approximate weight per variable.
+    plus brief explanations & weights.
     """
     fig = plt.figure(figsize=(8.27, 11.69))
     fig.clf()
@@ -483,24 +556,23 @@ def contender_matrix_page(pdf, params, base_points):
         weight="bold",
     )
 
-    y = 0.9
-    lh = 0.03
+    y = 0.88
+    lh = 0.028
 
     fig.text(0.1, y, "Variable definitions and approximate weights:", fontsize=12, weight="bold")
     y -= lh
     var_lines = [
-        "• Pre-AD points: official standings entering Abu Dhabi (anchor for WDC maths)",
-        "• μ (expected pts): baseline Abu Dhabi-like race expectation (primary driver, ~60%)",
-        "• σ (volatility): spread around μ; higher values mean more upside/downside (~15–20%)",
-        "• DNF prob: modeled non-finish probability, including engine risk effects (~10–15%)",
-        "• Engine risk: relative PU wear; mainly affects DNF scaling and a small pace penalty (~5–10%)",
-        "• Quali strength: relative grid performance vs. field (~5–10%, via strength adjustment)",
-        "• Track sim: performance on Yas Marina-like circuits (~5–10%, via μ and strength adjustment)",
+        "• Pre-AD points: official standings entering Abu Dhabi (WDC anchor)",
+        "• μ (expected pts): Abu Dhabi-like race expectation (primary driver, ~60%)",
+        "• σ (volatility): spread around μ; more upside/downside (~15–20%)",
+        "• DNF prob: non-finish probability, with engine risk (~10–15%)",
+        "• Engine risk: PU wear / usage; affects DNF and pace (~5–10%)",
+        "• Quali strength: relative grid performance (~5–10%)",
+        "• Track sim: performance on Yas Marina-like circuits (~5–10%)",
     ]
     fig.text(0.12, y, "\n".join(var_lines), fontsize=9, va="top")
-    y -= lh * (len(var_lines) + 1)
+    y -= lh * (len(var_lines) + 1.2)
 
-    # Table with drivers on rows and variables on columns
     trio = [d for d in TITLE_DRIVERS if d in params]
 
     col_labels = [
@@ -515,6 +587,7 @@ def contender_matrix_page(pdf, params, base_points):
     ]
 
     cell_text = []
+    row_colors = []
     for d in trio:
         p = params[d]
         row = [
@@ -528,8 +601,8 @@ def contender_matrix_page(pdf, params, base_points):
             f"{p.get('track_similarity', 0.0):.3f}",
         ]
         cell_text.append(row)
+        row_colors.append(get_driver_color(d))
 
-    # Create table
     ax = fig.add_axes([0.05, 0.05, 0.9, 0.45])
     ax.axis("off")
     table = ax.table(
@@ -542,6 +615,12 @@ def contender_matrix_page(pdf, params, base_points):
     table.set_fontsize(8)
     table.scale(1.0, 1.3)
 
+    # color row headers by driver color
+    for i, d in enumerate(trio, start=1):  # row 0 is header in table
+        cell = table[i, 0]
+        cell.set_facecolor(row_colors[i - 1])
+        cell.set_text_props(color="white")
+
     pdf.savefig(fig)
     plt.close(fig)
 
@@ -551,11 +630,14 @@ def params_plots_page(pdf, params):
     x = np.arange(len(all_drivers))
 
     # μ / σ bar plot
-    fig, ax = plt.subplots(figsize=(8.27, 5.5))
+    fig, ax = plt.subplots(figsize=(8.27, 11.69))
+    fig.subplots_adjust(top=0.85, bottom=0.2, left=0.12, right=0.95)
+
     mu_vals = [params[d]["mu_points"] for d in all_drivers]
     sigma_vals = [params[d]["sigma_points"] for d in all_drivers]
+    colors = [get_driver_color(d) for d in all_drivers]
 
-    ax.bar(x, mu_vals, yerr=sigma_vals, capsize=4)
+    ax.bar(x, mu_vals, yerr=sigma_vals, capsize=4, color=colors)
     ax.set_xticks(x)
     ax.set_xticklabels(all_drivers, rotation=45, ha="right")
     ax.set_title("Expected Abu Dhabi Points (μ) with Volatility (σ)")
@@ -566,9 +648,12 @@ def params_plots_page(pdf, params):
     plt.close(fig)
 
     # DNF probability bar plot
-    fig, ax = plt.subplots(figsize=(8.27, 5.5))
+    fig, ax = plt.subplots(figsize=(8.27, 11.69))
+    fig.subplots_adjust(top=0.85, bottom=0.2, left=0.12, right=0.95)
+
     dnf_vals = [params[d]["dnf_prob"] for d in all_drivers]
-    ax.bar(x, dnf_vals)
+    colors = [get_driver_color(d) for d in all_drivers]
+    ax.bar(x, dnf_vals, color=colors)
     ax.set_xticks(x)
     ax.set_xticklabels(all_drivers, rotation=45, ha="right")
     ax.set_title("Per-driver DNF Probability (Abu Dhabi)")
@@ -582,7 +667,7 @@ def params_plots_page(pdf, params):
 def finishing_distribution_page(pdf, pos_hist):
     """
     For each of the three contenders, plot the histogram of finishing positions
-    across all simulations. 3 stacked charts on a single page.
+    across all simulations. 3 stacked charts on a single portrait page.
     """
     drivers = [d for d in TITLE_DRIVERS if d in pos_hist]
     n = len(drivers)
@@ -592,24 +677,23 @@ def finishing_distribution_page(pdf, pos_hist):
     max_pos = max(len(v) for v in pos_hist.values())
     positions = np.arange(1, max_pos + 1)
 
-    fig, axes = plt.subplots(n, 1, figsize=(8.27, 10), sharex=True)
+    fig, axes = plt.subplots(n, 1, figsize=(8.27, 11.69), sharex=True)
+    fig.subplots_adjust(top=0.9, bottom=0.08, left=0.12, right=0.95, hspace=0.35)
     if n == 1:
         axes = [axes]
 
     for i, d in enumerate(drivers):
         ax = axes[i]
         counts = pos_hist[d]
-        # Pad if needed
         if len(counts) < max_pos:
             counts = np.pad(counts, (0, max_pos - len(counts)))
-        ax.bar(positions, counts)
+        ax.bar(positions, counts, color=get_driver_color(d))
         ax.set_ylabel("Count")
         ax.set_title(f"{d} — Finishing Position Distribution")
         ax.grid(axis="y", linestyle="--", alpha=0.4)
 
     axes[-1].set_xlabel("Finishing position")
 
-    fig.tight_layout(rect=[0, 0.03, 1, 0.95])
     pdf.savefig(fig)
     plt.close(fig)
 
@@ -617,13 +701,16 @@ def finishing_distribution_page(pdf, pos_hist):
 def outcome_plots_page(pdf, abu_win_probs, wdc_probs, pos_stats):
     drivers = TITLE_DRIVERS
     x = np.arange(len(drivers))
+    colors = [get_driver_color(d) for d in drivers]
 
     # Abu Dhabi win probabilities
-    fig, ax = plt.subplots(figsize=(8.27, 5.0))
+    fig, ax = plt.subplots(figsize=(8.27, 11.69))
+    fig.subplots_adjust(top=0.8, bottom=0.3, left=0.12, right=0.95)
+
     win_vals = [abu_win_probs[d] for d in drivers]
-    ax.bar(x, win_vals)
+    ax.bar(x, win_vals, color=colors)
     ax.set_xticks(x)
-    ax.set_xticklabels(drivers, rotation=45, ha="right")
+    ax.set_xticklabels(drivers, rotation=0)
     ax.set_title("Abu Dhabi 2025 — Race Win Probability (Model)")
     ax.set_ylabel("Probability")
     ax.grid(axis="y", linestyle="--", alpha=0.4)
@@ -634,11 +721,13 @@ def outcome_plots_page(pdf, abu_win_probs, wdc_probs, pos_stats):
     plt.close(fig)
 
     # WDC probabilities + concise summary
-    fig, ax = plt.subplots(figsize=(8.27, 5.5))
+    fig, ax = plt.subplots(figsize=(8.27, 11.69))
+    fig.subplots_adjust(top=0.8, bottom=0.25, left=0.12, right=0.95)
+
     wdc_vals = [wdc_probs[d] for d in drivers]
-    ax.bar(x, wdc_vals)
+    ax.bar(x, wdc_vals, color=colors)
     ax.set_xticks(x)
-    ax.set_xticklabels(drivers, rotation=45, ha="right")
+    ax.set_xticklabels(drivers, rotation=0)
     ax.set_title("World Drivers’ Championship — Title Probability (Post-Abu Dhabi)")
     ax.set_ylabel("Probability")
     ax.grid(axis="y", linestyle="--", alpha=0.4)
@@ -657,13 +746,69 @@ def outcome_plots_page(pdf, abu_win_probs, wdc_probs, pos_stats):
     summary_text = "\n".join(summary_lines)
 
     fig.text(
-        0.02,
-        0.02,
+        0.12,
+        0.05,
         summary_text,
         fontsize=9,
         va="bottom",
         ha="left",
     )
+
+    pdf.savefig(fig)
+    plt.close(fig)
+
+
+def summary_limitations_page(pdf):
+    fig = plt.figure(figsize=(8.27, 11.69))
+    fig.clf()
+    plt.axis("off")
+
+    fig.text(
+        0.5,
+        0.95,
+        "Summary, Limitations, and Future Improvements",
+        ha="center",
+        va="top",
+        fontsize=16,
+        weight="bold",
+    )
+
+    y = 0.88
+    lh = 0.03
+
+    fig.text(0.1, y, "Summary", fontsize=12, weight="bold")
+    y -= lh
+    sum_lines = [
+        "This report translates the 2025 season to date into a set of calibrated driver parameters and uses",
+        "Monte Carlo simulation to estimate how the Abu Dhabi Grand Prix is likely to unfold for the three",
+        "remaining title contenders. The model emphasizes recent performance, incorporates circuit-specific",
+        "features, and accounts for both volatility and reliability risk.",
+    ]
+    fig.text(0.12, y, "\n".join(sum_lines), fontsize=10, va="top")
+    y -= lh * (len(sum_lines) + 1.2)
+
+    fig.text(0.1, y, "Key Limitations", fontsize=12, weight="bold")
+    y -= lh
+    lim_lines = [
+        "• Model does not explicitly simulate safety cars, red flags, or strategic randomness.",
+        "• Weather is summarized with simple descriptors and does not capture full micro-climate effects.",
+        "• Engine risk is based on component counts and usage patterns, not detailed dyno/telemetry data.",
+        "• Driver behaviour (risk-taking under title pressure) is assumed to be stable relative to prior races.",
+        "• The calibration focuses on Rounds 1–23 and does not include practice-long-run pace data.",
+    ]
+    fig.text(0.12, y, "\n".join(lim_lines), fontsize=10, va="top")
+    y -= lh * (len(lim_lines) + 1.2)
+
+    fig.text(0.1, y, "Potential Extensions", fontsize=12, weight="bold")
+    y -= lh
+    ext_lines = [
+        "• Introduce scenario-specific runs (e.g., early safety car, changing wind, alternative strategies).",
+        "• Incorporate team-level tire degradation and pit-window modeling for more granular race dynamics.",
+        "• Refine engine risk with lap-level mileage and age per component rather than aggregate counts.",
+        "• Blend in practice/qualifying sector data to separate one-lap vs. long-run pace more explicitly.",
+        "• Cross-validate the framework on prior seasons to stress-test calibration choices.",
+    ]
+    fig.text(0.12, y, "\n".join(ext_lines), fontsize=10, va="top")
 
     pdf.savefig(fig)
     plt.close(fig)
@@ -681,6 +826,7 @@ def main():
     )
 
     with PdfPages(OUTPUT_PDF) as pdf:
+        cover_page(pdf)
         title_page(pdf, base_points, abu_win_probs, wdc_probs)
         methodology_page(pdf)
         data_overview_page(pdf, race, params)
@@ -689,6 +835,7 @@ def main():
         params_plots_page(pdf, params)
         finishing_distribution_page(pdf, pos_hist)
         outcome_plots_page(pdf, abu_win_probs, wdc_probs, pos_stats)
+        summary_limitations_page(pdf)
 
     print(f"Report written to: {OUTPUT_PDF}")
 

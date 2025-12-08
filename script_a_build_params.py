@@ -37,16 +37,31 @@ OUTFILE = "driver_params.json"
 
 # Only use data up to Round 23 (Abu Dhabi race itself is Round 24)
 MAX_ROUND_FOR_FORM = 23
-RECENCY_LAMBDA = 0.25  # higher = more weight on recent races
+# Decay rate for recency weighting; with the floor in exponential_weight below,
+# the last 5–6 races carry ~60% of total weight.
+RECENCY_LAMBDA = 0.25
 
 
 def load_csv(path: Path) -> pd.DataFrame:
     return pd.read_csv(path)
 
 
-def exponential_weight(rounds: pd.Series, lam: float) -> np.ndarray:
+def exponential_weight(rounds: pd.Series, lam: float, floor: float = 0.10) -> np.ndarray:
+    """
+    Recency weights with an exponential shape and a floor.
+
+    Raw (unnormalized) form:
+        w_raw = floor + (1 - floor) * exp(-lam * (max_r - round))
+
+    - lam   controls how fast weights decay backwards in time
+    - floor ensures early-season races still retain a non-trivial share
+
+    Caller should still normalize with: w = w / w.sum().
+    """
     max_r = rounds.max()
-    return np.exp(-lam * (max_r - rounds))
+    base = np.exp(-lam * (max_r - rounds))
+    w_raw = floor + (1.0 - floor) * base
+    return w_raw
 
 
 def build_engine_risk(df: pd.DataFrame) -> pd.DataFrame:
